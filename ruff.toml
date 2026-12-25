@@ -1,0 +1,77 @@
+exclude = [
+    ".git",
+    ".ruff_cache",
+    ".venv",
+    "build",
+    "dist",
+]
+
+line-length = 120
+indent-width = 4
+target-version = "py314"
+
+[lint.mccabe]
+max-complexity = 6
+
+[lint]
+select = [
+    "A",
+    "ARG",
+    "B",
+    "C4",
+    "COM",
+    "D",
+    "F",
+    "I",
+    "INT",
+    "ISC",
+    "N",
+    "NPY",
+    "Q",
+    "RUF",
+    "UP",
+    "E",
+    "W",
+    "ANN",
+    "ASYNC",
+    "S",
+    "FBT",
+    "DTZ",
+    "T10",
+    "EM",
+    "ICN",
+    "LOG",
+    "G",
+    "INP",
+    "PIE",
+    "T20",
+    "PT",
+    "RSE",
+    "RET",
+    "SLF",
+    "SIM",
+    "SLOT",
+    "TID253",
+    "TC",
+    "PTH",
+    "FLY",
+    "C90",
+    "PD",
+    "PERF",
+    "PGH",
+    "TRY",
+    "FURB",
+]
+ignore = [
+    "RUF201",
+    "PERF203",
+    "COM812",
+    "COM819",
+]
+extend-select = [
+    "D402",
+    "D417",
+]
+
+[lint.pydocstyle]
+convention = "numpy"

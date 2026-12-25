@@ -1,0 +1,27 @@
+[project]
+name = "tai-code-example"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Komarov Anton", email = "a.komarov@ispras.ru" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "pydantic>=2.14.4",
+    "torch>=2.14.1",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.15",
+]
+
+
+[project.scripts]
+tai-code-example = "tai_code_example:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"

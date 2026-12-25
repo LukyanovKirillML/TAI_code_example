@@ -1,0 +1,17 @@
+name: Ruff Linter
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  ruff_lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Run Ruff Linter
+        uses: astral-sh/ruff-action@v3
+        with:
+          src: "." 
